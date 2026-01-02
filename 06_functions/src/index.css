@@ -1,0 +1,11 @@
+@import "tailwindcss";
+*{
+  background-color: black;
+  color: #ffffff;
+}
+
+div{
+  height: 300px;
+  width: 300px;
+  background-color: aqua;
+}
